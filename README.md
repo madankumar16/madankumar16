@@ -3,7 +3,8 @@
 
 <p align="center">
   ECE student (VTU, 2028) · STM32 & ESP32 · Embedded C<br>
-  Looking for <b>embedded / firmware internships</b> — Bangalore or remote India
+  Looking for <b>embedded / firmware internships</b> — Bangalore or remote India<br>
+  <a href="https://madans-portfolio.vercel.app"><b>See my portfolio</b></a>
 </p>
 
 <p align="center">
@@ -51,6 +52,12 @@ An STM32 board reads an LM35 temperature sensor, shows it on an LCD, and sounds 
 
 | Project | What it does |
 |---|---|
+| [Path Traffic Controller](https://path-supervisor.vercel.app) | Live dashboard for two ESP32 inspection robots |
+| [r3-controller](https://github.com/madankumar16/r3-controller) | Bluetooth joystick phone app that drives my R3 inspection robot (Flutter) |
+| [esp8266-snake-game](https://github.com/madankumar16/esp8266-snake-game) | Snake on an 8x8 LED matrix, played with a joystick on a NodeMCU ESP8266 |
+| [robopets](https://github.com/madankumar16/robopets) | Two original 3D transforming robots that live on your Windows desktop |
+| [robopet-desktop](https://github.com/madankumar16/robopet-desktop) | A robot desktop pet drawn entirely from code in Python |
+| [mumbai-2611-memorial](https://github.com/madankumar16/mumbai-2611-memorial) | Digital memorial to the lives lost in the 26/11 Mumbai attacks |
 | [LLM-Embedded-Diagnostics](https://github.com/madankumar16/LLM-Embedded-Diagnostics) | Reads fault logs from my STM32/ESP32 boards and explains them in plain English |
 | [food-product-scanner](https://github.com/madankumar16/food-product-scanner) | Scan a food barcode or label to see what's inside — web + phone app |
 | [india-signal-network](https://github.com/madankumar16/india-signal-network) | Live dashboard showing internet outages across India |
